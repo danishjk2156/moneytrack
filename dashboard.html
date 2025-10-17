@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+ul li {
+    float: right;
+}
+ul li a {
+    display: block;
+    padding: 12px 14px;
+    text-align: center;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ccc; /* thin gray line */
+    margin: 0;
+}
+
+h3 {
+    font-weight: bold;
+    margin: 20px 0 10px;
+}
+
+/* 🔹 Overview Section */
+.overview {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    gap: 20px; /* space between boxes */
+}
+.overview-box {
+    background-color: aliceblue;
+    border-radius: 10px;
+    text-align: center;
+    width: 180px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* soft shadow */
+}
+.overview-box h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+.overview-box p {
+    margin: 8px 0 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* 🔹 Transactions */
+.recent-transaction {
+    margin: 20px 0;
+}
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f9f9f9;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.transaction span:first-child {
+    font-weight: 500;
+}
+.transaction span:last-child {
+    font-weight: bold;
+    color: #e74c3c; /* red for expense */
+}
+
+            </style>
+    <nav>
+        <ul>
+        
+       
+        
+        <li><a href="">budgets</a></li>
+        <li><a href="">reports</a></li>
+        <li></li>
+        <li></li>
+        <li><a href="">Dashboard</a></li>
+     <li><a href="">bank account</a></li>
+    <li><a href="">transaction</a></li>
+    
+    
+    
+    </ul>
+        <hr>
+    </nav>
+    <div class="overview">
+        
+        <div class="overview-box">
+            <h4>Total expenses</h4>
+            <p>Rs 3000</p>
+
+        </div>
+        <div class="overview-box">
+            <h4>Total expenses</h4>
+            <p>Rs 3000 </p>
+
+        </div><div class="overview-box">
+            <h4>Total expenses</h4>
+            <p>Rs 3000 </p>
+
+        </div>
+    </div>
+    <div class="recent-transaction">
+        <h3>Recent Transaction</h3>
+        <div class="transaction">
+            <span>fresh items <br>
+            groceries</span>
+            <span>Rs 120 </span>
+        </div>
+        <div class="transaction">
+ <span>fresh items<br>
+tech</span>
+            <span>Rs 120 </span>
+        </div>
+    </div>
+    
+</body>
+</html>

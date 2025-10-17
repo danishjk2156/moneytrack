@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Transactions</title>
+    <style>
+        body {
+         display: flex;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            
+            max-width: 600px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 150vh;
+            
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .bank-account {
+            
+            margin-bottom: 20px;
+           
+        }
+        .bank-account div {
+            margin-bottom: 10px;
+        }
+        .add-account {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .transactions {
+            border-top: 1px solid #ccc;
+            padding-top: 15px;
+        }
+        .transaction-category {
+            margin-top: 15px;
+        }
+        .transaction {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+        }
+        .amount {
+            color: #ff0000; /* Red for expenses */
+        }
+        .income .amount {
+            color: #28a745; /* Green for income */
+        }.bank-account-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.balanc {
+    margin: 0; /* remove default paragraph spacing */
+}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Recent Transactions</h1>
+    
+    <div class="bank-account">
+        <h2>Bank Account Details</h2>
+        <div>SBI - XXXX XXXX XXXX 1234  
+        <p class="balanc"> Balance: ₹5,234.50</p></div>
+        <div>BOI - XXXX XXXX XXXX 1234      
+        <p class="balanc">Balance: ₹12,789.20</p></div>
+        <button class="add-account">Add Bank Account</button>
+    </div>
+
+    <div class="transactions">
+        <h2>Today</h2>
+        <div class="transaction">
+            <div>Grocery Foods Market (Grocery)</div>
+            <div class="amount">-₹45.00</div>
+        </div>
+        <div class="transaction">
+            <div>Food (Utilities)</div>
+            <div class="amount">-₹87.50</div>
+        </div>
+
+        <div class="transaction-category">
+            <h2>Yesterday</h2>
+            <div class="transaction">
+                <div>Cinema (Entertainment)</div>
+                <div class="amount">-₹22.00</div>
+            </div>
+            <div class="transaction">
+                <div>Cafe Mocha (Dining)</div>
+                <div class="amount">-₹15.75</div>
+            </div>
+            <div class="transaction income">
+                <div>Freelance Work (Income)</div>
+                <div class="amount">+₹500.00</div>
+            </div>
+        </div>
+
+        <div class="transaction-category">
+            <h2>Last Week</h2>
+            <div class="transaction">
+                <div>Online Store (Shopping)</div>
+                <div class="amount">-₹120.00</div>
+            </div>
+            <div class="transaction">
+                <div>Taxi Service (Transportation)</div>
+                <div class="amount">-₹35.50</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
